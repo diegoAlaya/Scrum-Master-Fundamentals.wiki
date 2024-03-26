@@ -18,6 +18,6 @@
 2. El **producto Owner** desarrolla el Backlog priorizado -> **Historias de usuario**
 3. Cada Sprint comienza con la **Sprint Planning**
 4. Sprints (donde se desarrollando potenciales incrementos o enviables del producto)
-4.1 Daily -> discución de los avaces
-5. Sprint review -> Demostracion de los entregables
-6. Retrospectiva
+5. Daily -> discución de los avaces
+6. Sprint review -> Demostracion de los entregables
+7. Retrospectiva
