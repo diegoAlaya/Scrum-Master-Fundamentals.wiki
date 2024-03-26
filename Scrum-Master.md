@@ -21,3 +21,5 @@
 5. Daily -> discución de los avaces
 6. Sprint review -> Demostracion de los entregables
 7. Retrospectiva
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/00c9a28b-cc10-4494-94c8-56bb382d2fcd)
