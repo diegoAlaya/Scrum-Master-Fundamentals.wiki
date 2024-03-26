@@ -14,7 +14,7 @@
 * Fuertes: Equipos interdiciplinarios, auto organizados, empoderaados, que trabajan durante periodos definidos llamadas sprints
 
 ## Proceso
-1. Reunion de **StakeHolder **-> Vision del proyecto
+1. Reunion de **StakeHolders** -> Vision del proyecto
 2. El **producto Owner** desarrolla el Backlog priorizado -> **Historias de usuario**
 3. Cada Sprint comienza con la **Sprint Planning**
 4. Sprints (donde se desarrollando potenciales incrementos o enviables del producto)
