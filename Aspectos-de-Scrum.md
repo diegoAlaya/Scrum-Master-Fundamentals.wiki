@@ -1,10 +1,10 @@
 * Organización: Es clave definir las funciones, roles y responsabilidades es clave para un proyecto Scrum
-> Roles Centrales: Se requieren obligadamente para crear el producto o servicio del proyecto; Producto Owner, Scrum Master y Equipo Scrum. Estan completamente comprometidos con el proyecto y con el exito de este.
+> **Roles Centrales:** Se requieren obligadamente para crear el producto o servicio del proyecto; Producto Owner, Scrum Master y Equipo Scrum. Estan completamente comprometidos con el proyecto y con el exito de este.
 * Producto Owner: Responsable de lograr el maximo valor empresarial para el proyecto, ademas de articular los requerimientos del cliente y mantener la justificación del negocio para el proyecto. la voz del cliente
 * Scrum Master: Es el facilitador, qeu asegura quye el equipo tenga el ambiente apropiado, guia facilita y  enseña las practicas de scrum. asegura que los porcesos del scrum sean llevados a cabo. es importante señalar que las acciones que tome el Scrum master para por ejemplo, mitigar un bloqueo sean demostrables en terminos de benficios.
 * Equipo Scrum: Equipo responsable de entender los requerimientos y proceden a cumplir los requerimientos establecidos por el product owner 
 
-> Roles No centrales: Personas opcionales que puede incluir a todo el equipo que tienen interes en el proyecto pero no interfieren directamente con el proyecto. 
+> **Roles No centrales:** Personas opcionales que puede incluir a todo el equipo que tienen interes en el proyecto pero no interfieren directamente con el proyecto. 
 
 ***
 
