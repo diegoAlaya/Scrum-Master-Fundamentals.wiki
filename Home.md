@@ -1,1 +1,1 @@
-Welcome to the Scrum-master wiki!
+Notas sobre Scrum Fundamentals
