@@ -5,4 +5,4 @@
 * [Proceso](https://github.com/diegoAlaya/Scrum-master/wiki/Proceso)
 * [Ceremonias](https://github.com/diegoAlaya/Scrum-master/wiki/Ceremonias-Scrum)
 * [Grandes Proyectos](https://github.com/diegoAlaya/Scrum-master/wiki/Grandes-proyectos-y-empresas)
-* [Scrum vs Método Tradicional](https://github.com/diegoAlaya/Scrum-master/wiki/Scrum-vs-m%C3%A9todo-tradicional/_edit)
+* [Scrum vs Método Tradicional](https://github.com/diegoAlaya/Scrum-master/wiki/Scrum-vs-m%C3%A9todo-tradicional)
