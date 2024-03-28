@@ -1,0 +1,2 @@
+* Generalmente para saber si un proyecto puede considerarse grande o pequeño, se debe analizar si este necesita de multiples Scrum master o Products Owners
+* Por lo general los desafiados que se enfrenta un Scrum Master en un portafolio o grandes proyectos, son los mismo que de un poryecto particular, considerando entradas, salidas y herramientas, pero si se deben tener encuenta otras consideraciones, como conflictos del negocio con el portafolio o programa, que deben estar en armonia, ademas de la coordinacion y priorizaciones correspondientes.  
