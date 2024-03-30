@@ -29,6 +29,40 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 ![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/ff03e4bf-cae0-4ea4-a314-2ab0f5f4e9ac)
 
 ## Auto-organización
+* Scrum sostiene que los equipos automtivados buscan aceptar mayores responsabilidades y entregar mas valor cuando estos estan auto organizados
+* Scrum contiene un liderazgo servicial, un lider enfocado en las necesidas de los miembros del equipo 
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/e09d5c29-31a2-4604-b28a-a89e1f1edb8a)
+
+* A pesar de que es el product owner quien representa la voz del cliente, y crea las historias de usuario, es el equipo quien estima y aborda las tareas necesarias para llevar a cabo el sprint, incluyendo estimaciones, etc.
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/30a0d320-b1bf-4f71-8ac5-a42f30abbbea)
+
+* Metas de un equipo auto-organizado
+1. Entender la visión del proyecto y valor
+2. Estimar y asignar las tareas de las historias de usuario por ellos mismos
+3. Identificar las tareas individuales
+4. Aplicar y aprovechar su expertis
+5. Entregar resultados tangibles y demostrables
+6. Resolver problemas por ellos mismos
+7. Aclarar discrepancias o dudas
+8. Mantener la estabilidad de los miembros del equipo durante la duración del proyecto
+9. Aprender nuevas habilidades
+10. Estar dispuesto al aprendizaje
+
+## Colaboración: refiere a como el equipo y stakehoders trabajan juntos para entregar valor, crear y validar los entregables del proyecto en miras de cumplir con la visión del proyecto.
+
+* Es importante aclarar la diferencia entre **Cooperación** y **Colaboración**.
+1. Cooperación: Suma del trabajo de varios miemnros de un equipo
+2. Colaboración: Trabajo en conjunto de cada miembros para producir algo mas grande
+
+* Existen tres dimensiones del trabajo colaborativo:
+1. Conocimiento: Las personas que trabajan juntas deben estar al tanto del trabajo de las demás
+2. Articulación: Los colaboradores deben repartir el trabajo en unidades entre los miembros del equipo, y luego reintegrarlo
+3. Apropiación: Adaptación de la tecnología a la propia situación individual
+
+
+
 
 
 
