@@ -14,3 +14,5 @@ Se puede aplicar a portafolios, programas y projectos de cualquier area de la in
 5. Time-boxing: El tiempo se considera la limitante principal, y muchos procesos tienen un tiempo fijo.
 
 6. Desarrollo iterativo: todo el trabajo es dividio en unidades que juntos pueden producir potencialmnete un entregable lanzable.
+
+## Guía de Roles y Control de Procesos Emprical
