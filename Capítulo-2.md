@@ -17,3 +17,34 @@ Se puede aplicar a portafolios, programas y projectos de cualquier area de la in
 6. Desarrollo iterativo: todo el trabajo es dividio en unidades que juntos pueden producir potencialmnete un entregable lanzable.
 
 ## Guía de Roles y Control de Procesos Emprical
+1. **Transparencia**:
+Permite que todos los procesos de Scrum sean observables por cualquier persona. lo que promueve un fácil y transparente flujo de información lo que crea una cultura de trabajo abierta.
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/fcbc256e-e678-488e-9449-7122c510f213)
+
+2. **Inspección**: Constante entrega de feedback, revisión de scrumboard, busqueda de aprobación de los entregables del sprint y validación de sprint.
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/d642ba64-b458-453b-9800-665791935980)
+
+3. **Adaptación**: Sucede cuando el scrum team y los stakehoders aprender a traves de la transparencia e inspeccion y se adapta haciendo mejoras en el trabajo que ellos hacen, mediante las daily, identificación de riesgo, solicitudes de cambio, refinamiento del backlog, mejoras accionables en las retrospectivas, lecciones aprendidas.
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/ff03e4bf-cae0-4ea4-a314-2ab0f5f4e9ac)
+
+## Auto-organización
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
