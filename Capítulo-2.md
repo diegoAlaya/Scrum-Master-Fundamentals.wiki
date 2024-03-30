@@ -50,7 +50,8 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 9. Aprender nuevas habilidades
 10. Estar dispuesto al aprendizaje
 
-## Colaboración: refiere a como el equipo y stakehoders trabajan juntos para entregar valor, crear y validar los entregables del proyecto en miras de cumplir con la visión del proyecto.
+## Colaboración: 
+* refiere a como el equipo y stakehoders trabajan juntos para entregar valor, crear y validar los entregables del proyecto en miras de cumplir con la visión del proyecto.
 
 * Es importante aclarar la diferencia entre **Cooperación** y **Colaboración**.
 1. Cooperación: Suma del trabajo de varios miemnros de un equipo
