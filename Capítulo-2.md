@@ -1,3 +1,4 @@
+## Introducción
 * Los principios de Scrum no son negociables, para asegurar una confianza y aplicación correcta del framework.
 Se puede aplicar a portafolios, programas y projectos de cualquier area de la industria, tamaño o complejidad.
 * Producto: producto, servicio o entregable
