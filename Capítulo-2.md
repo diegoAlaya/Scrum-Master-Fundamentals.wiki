@@ -50,7 +50,7 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 9. Aprender nuevas habilidades
 10. Estar dispuesto al aprendizaje
 
-## Colaboración: 
+## Colaboración
 * refiere a como el equipo y stakehoders trabajan juntos para entregar valor, crear y validar los entregables del proyecto en miras de cumplir con la visión del proyecto.
 
 * Es importante aclarar la diferencia entre **Cooperación** y **Colaboración**.
@@ -62,6 +62,23 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 2. Articulación: Los colaboradores deben repartir el trabajo en unidades entre los miembros del equipo, y luego reintegrarlo
 3. Apropiación: Adaptación de la tecnología a la propia situación individual
 
+* El manifiesto agil hace incapié en **"la colaboración del cliente sobre la negociación contractual"**
+
+* Siempre el objetivo es entregar el mayor valor, de entre la colaboración entre los miembros de scrum, Scum Master, Product Owner, Scrum team y los stakeholders durante todo el proyecto.
+
+* **Beneficios**:
+1. Las necesidades de cambio debido a requisitos mal clarificados se reducen al mínimo.
+2. Los riesgos se identifican y se atienden de manera eficiente
+3. Lograr el verdadero potencial del equipo. Si un miembro del equipo se atrasa en la entrega de alguna tarea los demas miebros colaboran en en dicha entrega para asegurar la entrega del sprint.
+4. Lecciones aprendidas en colaboración
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/882616c9-c02c-4794-bc3f-096f552f7df0)
+
+*Co-ubicación* en scrum es importante tener un canal de coomunicaciones abierto y directo. por eso es importante que los miembros esten bien colocados correctamente, facilita la comunicación forma e informal, reduce fricciones, las preguntas son respondidas en el momento, mayor confianza, etc. Trabajan ela misma oficina
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/0cb21804-6889-4d22-ad99-5ef35cbe504c)
+
+* Es importante recurrir a las herramientas para llevar a cabo las reuniones, documentación coordinacion, etc, para cuando el equipo se encuentra distribuido, por distintas razones, como localización.
 
 
 
