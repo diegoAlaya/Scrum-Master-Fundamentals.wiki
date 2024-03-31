@@ -78,7 +78,7 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 
 ![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/0cb21804-6889-4d22-ad99-5ef35cbe504c)
 
-* Es importante recurrir a las herramientas para llevar a cabo las reuniones, documentación coordinacion, etc, para cuando el equipo se encuentra distribuido, por distintas razones, como localización.
+* Es importante recurrir a las herramientas para llevar a cabo las reuniones, documentación coordinacion, diagramas, calendarios, conferencias video llamada, flujos de trabajo, , etc, para cuando el equipo se encuentra distribuido, por distintas razones, como localización.
 
 
 
