@@ -110,6 +110,17 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 4. **Sprint review**: después del final del sprint, procesar y valdiar el sprint. el PO valida y revisa según los criterios de aceptación, y rechaza o acepta las historias de usuario.
 5. **Retrospectiva** (4 hrs): Reflexión, colaboracion, que salio bien o mal, oportunidad de mejoras. 
 
+## Desarrollo Iterativo
+* Es la repetición de un proceso que tiene como objetivo acercarse cada vez mas a la meta o resultado deseado. Cada repeteción es llamada proceso de iteración y es el resultado de una iteración usada como punto de partida de la sgte. iteración
+
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/e5b9267a-f30a-457f-9bd5-8f290030376a)
+
+* Los procesos de crear historias de usuario, estimarlas, y comprometerlas  son usados para agregar new requerimientos al backlog priorizado de productos.
+
+* Esquema de como los proyectos scrum se completabn de manera iterativa
+![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/8cd975e5-f459-4099-abb9-34f243df995b)
+
+* El beneficio principal es que pertime la correcion a medida que todas las personas involucradas obtienen una mejor comprensión de lo que se debe entregar com parte del proyecto e incorporar lo aprendido de manera iterativa, y asi el tiempo y esfuerzo requerido se reduce en pproducir los entregables.
 
 
 
