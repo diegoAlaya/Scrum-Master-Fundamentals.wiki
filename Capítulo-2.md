@@ -80,10 +80,35 @@ Permite que todos los procesos de Scrum sean observables por cualquier persona. 
 
 * Es importante recurrir a las herramientas para llevar a cabo las reuniones, documentación coordinacion, diagramas, calendarios, conferencias video llamada, flujos de trabajo, , etc, para cuando el equipo se encuentra distribuido, por distintas razones, como localización.
 
+## Priorización basada en valor
 
+* Scrum basa su manejo en entregar el máximo valor en un minimo de tiempo, **Priorización**, determina y separa que debe ser hecho ahora y que necesit aser hecho después
 
+* Scum usa este concepto como nucleo de sus principios y dirije la estructura y funcionalidades de framework completo, ayuda a los proyectos a beneficiarse de la adaptabilidad y desarrollos iterativos.
 
+* ¿Quién se encarga?. Ekl product Owner prioriza las historias de usuario en el backlog del producto, una vez que el PO ha recibido los reuqerimientos, este las escribe en modo de historias de usuario viables. este trabaja en conjunto con los clientes y stakeholders para revisar cuales requisitos del negocio ofrecen el mayor valor del noegocio.
 
+* Mientras se priorizan las hisotieras de usuario en el backlog priorizado del producto, se consideran 3 factores:
+1. Valor
+2. Riesgo o Incertidumbre
+3. Dependencias
+
+## Time Boxing (Bloque de tiempo)
+* Scrum trata el tiempo com ouna de las limitantes mas importantes en la gestión de un proyecto.
+* Time boxing propone bloques de tiempo para cada proceso y actividad en un proyecto de scrum
+* beneficios:
+1. Procesos eficientes de desarrollo
+2. Menos gastos generales
+3. Altas velocidades para los equipos
+
+* los time boxing se traducen en:
+1. **daily** (15 min)
+2. **Sprint** (2, 4 o 6 semanas según sea el caso)
+3. **Sprint planning** (antes de cada sprint, planificacion y estimación)
+* Definción del objetivo: el PO explica las histyorias de usuario de mas alta prioridad o los requerimientos
+* Estimación de Tareas: El equipo decide como completar los elementos seleccionados en el backlog prioizado de productos.
+4. **Sprint review**: después del final del sprint, procesar y valdiar el sprint. el PO valida y revisa según los criterios de aceptación, y rechaza o acepta las historias de usuario.
+5. **Retrospectiva** (4 hrs): Reflexión, colaboracion, que salio bien o mal, oportunidad de mejoras. 
 
 
 
