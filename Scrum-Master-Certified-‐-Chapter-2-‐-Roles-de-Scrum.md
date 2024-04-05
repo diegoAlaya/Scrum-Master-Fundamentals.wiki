@@ -54,7 +54,6 @@ Etapa de formación (Forming): La etapa de formación es la primera etapa en la 
 * Ayuda a determinar miembros del equipo scrum
 * Plan de colaboracion
 * Desarrollar plan de formacion del quipo con el scrum master
-
 * Determina los requisitos generales iniciales del proyecto y dar inicio a las actividades del mismo
 * Representar a los usuarios del producto o servicio con un conocimieento integral de la comunidad de usuarios
 * Asegurar los recursos financieros del proyecto al inicio y durante su transcurso
@@ -64,10 +63,28 @@ Etapa de formación (Forming): La etapa de formación es la primera etapa en la 
 
 _Leer capitulo completo sobre este rol_ 
 
-2. **The Scrum Master**
+2. **The Scrum Master**: Lider de apoyo, facilitador, asegura un ambiente productivbo para el equipo, hace que se cumplan, aspectos, procesos, y principios de scrum
+* Facilita la creracion de epicas y personas
+* ayudar al PO a crear histoprias de usuarios y criterios de aceptacion
+* Ayuda a el equipo a crear entregables de acuerdo al ssprint
+* ayuda a actualizar el scrumboard e impedimentos
+
 
 _Secciones 3.3, 3.5, 3.6, 3.8 y 3.10.4_
 
-3. **Scrum Team**
+3. **Scrum Team**: Grupo de persopnas que trabajan en las historiasde usuario en el sprint backlog para crear los entregables para el propyecto
+* Crear entregables
+* Identifica riesgos e implementa mitigacion de riesgos si los hay
+* Actualiza el log de impedimentos y dependencias
+* Actualiza rl burndow chart, scrumboard and log de immpedimentos
+* Discute sobre los issues de los miembros y busca soluciones y motivaciones para el equipo
+* identifica riersgos
+* Presenta soluciones de cambios si lo requiere
+* **El tamaño optimo de un equip escrum es de 6 a 10 miembros**
 
 _Secciones 3.3, 3.6 y 3.8_
+
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/c15f8d69-0e8f-43bf-b2e4-9fb81bdf7203)
+
+
+
