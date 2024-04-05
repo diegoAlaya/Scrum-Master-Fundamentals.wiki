@@ -86,5 +86,14 @@ _Secciones 3.3, 3.6 y 3.8_
 
 ![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/c15f8d69-0e8f-43bf-b2e4-9fb81bdf7203)
 
+3. **Roles no centrales**: (Business stakeholders)
+* Clientes (Externo o internos)
+* Usuarios (Externo o internos)
+* Patrocinadores Provee recursos o apoyo al proyecto
+* Servicio de apoyo: Capacitacion, logistica, publicadad, finanzas, etc.
+* vendedores (proveedores)
+* Scrum Guidance body (opcional): actua como estructura consultora u orientaciòn para todos los niveles de jerarquia en el proyecto
+
+
 
 
