@@ -1,4 +1,4 @@
-Los procesos de Scrum abordan las actividades especificas y el flujo del un proyecto Scrum. (19 procesos en 5 fases)
+Los procesos de Scrum abordan las actividades especificas y el flujo del un proyecto Scrum. (**19 procesos** en **5 fases**)
 
 ![image](https://github.com/diegoAlaya/Scrum-master/assets/90165804/57683d37-5bf6-42b3-bafa-c84edab574c5)
 
