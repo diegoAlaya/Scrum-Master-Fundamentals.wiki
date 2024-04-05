@@ -32,7 +32,7 @@ Los procesos de Scrum abordan las actividades especificas y el flujo del un proy
 > 4. Revision y retrospectiva
 
 1. Demostrar y validar el sprint al product Owner, el objetivo es lograr la aceptación del producto o servicio
-2. Retrospectiva: Discusion de lecciones aprendidas para futuros sprint
+2. Retrospectiva: Discusion de lecciones aprendidas para futuros sprint, se documenta en forma de lecciones
 
 > 5. Lanzamiento
 
