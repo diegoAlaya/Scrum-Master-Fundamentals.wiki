@@ -14,4 +14,7 @@
 
 * **Cambio**: Los procesos de Scrum estan diseñados para aceptar el cambio, y minimizar los riesgos o impacto negativo derivados de este cambio. los stakeholders, ya sea clientes, usuarios, patrocinadores, cambian de idea durante el proyecto, requisitos volatiles. para esto sirven los sprints en cada entrega se realiza un feedback del entregable que permite adaptar y aplicar el cambio.
 
-* **Riesgo**: Un evento incierto que puede contribuir al exito (oportunidades) o falla de un proyecto (amenazas). debe ser iterativa  y deben ser **identificados** y **evaluados** ademas de un curso adecuado de accion. se deve responder en base a **La probabilidad de ocurrencia** y **Posibilidad de impacto** en caso de que tal evento ocurra. es importante ademas identificar los efectos nacidos de un evento de riesgo.   
+* **Riesgo**: Un evento incierto que puede contribuir al exito (oportunidades) o falla de un proyecto (amenazas). debe ser iterativa  y deben ser **identificados** y **evaluados** ademas de un curso adecuado de accion. se deve responder en base a **La probabilidad de ocurrencia** y **Posibilidad de impacto** en caso de que tal evento ocurra. es importante ademas identificar los efectos nacidos de un evento de riesgo.
+
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/7c45ee94-a154-4f5d-98bd-c21e7cc1691b)
+  
