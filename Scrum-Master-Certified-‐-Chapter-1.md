@@ -6,7 +6,7 @@
 
 4. **Cliente**: El cliente es un individuo u organización que adquiere el producto servicio u otro resultado de un proyecto. En cualquier organización, dependiendo del proyecto, puede haber clientes internos (dentro de la misma organización) o clientes externos (fuera de la organización).
 
-5. **Colaboración **: La colaboración en Scrum se refiere a que el equipo principal de Scrum trabaja e interactúa con los interesados del negocio para crear y validar los resultados del proyecto a fin de cumplir con los objetivos que se plantean en la visión del proyecto. La colaboración se produce cuando un equipo trabaja en conjunto para contraponer los aportes del otro a fin de producir algo más grande.
+5. **Colaboración**: La colaboración en Scrum se refiere a que el equipo principal de Scrum trabaja e interactúa con los interesados del negocio para crear y validar los resultados del proyecto a fin de cumplir con los objetivos que se plantean en la visión del proyecto. La colaboración se produce cuando un equipo trabaja en conjunto para contraponer los aportes del otro a fin de producir algo más grande.
 
 6. **Control de Calidad**: El control de calidad es la ejecución de las actividades de calidad planeadas por el Equipo Scrum en el proceso de creación de entregables con la potencialidad de enviarse. Incluye también el aprendizaje de cada serie de actividades realizadas a fin de lograr una mejora continua.
 
@@ -45,10 +45,10 @@
 
 * **Desarrollo sostenible**: ritmo constante, ayuda a mejorar la calidad de la entrega
 
-* ** Continua atencion a la excelencia tecnica y el buen diseño**: CI, Refactoring, Arquitectura incremental.
+* **Continua atencion a la excelencia tecnica y el buen diseño**: CI, Refactoring, Arquitectura incremental.
 
 * **Simplicidad** : Arte de maximizar trabajo no realizado, pequeñas tareas, centradas en el valor
 
 * **mejoras Arquitecturales, requesitos y diseños emergen de equipos autorganizados**
 
-* ** En intervalos regulares, el quipo relflexiona sobre como ser mas eficaz** 
+* **En intervalos regulares, el quipo relflexiona sobre como ser mas eficaz** 
