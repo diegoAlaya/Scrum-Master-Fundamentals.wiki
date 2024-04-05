@@ -52,3 +52,5 @@
 * **mejoras Arquitecturales, requesitos y diseños emergen de equipos autorganizados**
 
 * **En intervalos regulares, el quipo relflexiona sobre como ser mas eficaz** 
+
+## 
