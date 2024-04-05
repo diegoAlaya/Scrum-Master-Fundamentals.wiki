@@ -25,5 +25,30 @@
 13. **Transparencia**: La transparencia permite que todos puedan observar las facetas de cualquier proceso de Scrum. Compartir toda la información conduce a un ambiente de alta confianza.
 
 
+## Agile General
+* **Agilidad**: capacidad de equilibrar la felxibilidad con la estabilidad
 
+##  Principios Ágiles
+* **Stafisfacciones del cliente**: La prioridad de cualqueier proyecto utilizando metodologias agiles es satisfacer al cliente a traves de la entrega temprana y continua de SW
 
+* **Requisitos cambiantes**: Incluso tarde en el desarrollo, Patrones de negocios cambiantes y adaptativos. 
+
+* **Entrega de SW con frecuencia**: A partir de un par de semanas a un par de meses, incrementos
+
+* **La gente de negocios y los devs deben trabajar juntos todos los dias durante el proyecto**
+
+* **Construir proyectos alrededor de individuos motivados**: enfazis en las personas y sus interacciones
+
+* **EL metodo mas eficiente y eficas de comunicaciones con y dentro del equipo de desarrollo es la conversaciones cara a cara**
+
+* **El SW de trabajo es la medida principal de progreso**: Agil mide el exito del proyecto basado en la entrega de valor entregado
+
+* **Desarrollo sostenible**: ritmo constante, ayuda a mejorar la calidad de la entrega
+
+* ** Continua atencion a la excelencia tecnica y el buen diseño**: CI, Refactoring, Arquitectura incremental.
+
+* **Simplicidad** : Arte de maximizar trabajo no realizado, pequeñas tareas, centradas en el valor
+
+* **mejoras Arquitecturales, requesitos y diseños emergen de equipos autorganizados**
+
+* ** En intervalos regulares, el quipo relflexiona sobre como ser mas eficaz** 
