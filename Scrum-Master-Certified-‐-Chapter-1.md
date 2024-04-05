@@ -53,4 +53,11 @@
 
 * **En intervalos regulares, el quipo relflexiona sobre como ser mas eficaz** 
 
+## Scrum
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/cf1eccb4-5045-42f5-ab42-478dfc352a6b)
+
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/ca680664-d10b-432a-bd3d-c90cb343383d)
+
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/a02d4241-8c03-4a2f-a7d6-35a841b9f2f3)
+
 ## 
