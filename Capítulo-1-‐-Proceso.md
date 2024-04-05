@@ -7,12 +7,12 @@ Los procesos de Scrum abordan las actividades especificas y el flujo del un proy
 
 > 1. Inicio
 
-1. Crear Vision del proyecto: caso de negocio del proyecto
+1. Crear Vision del proyecto: (product owner es identificado) Caso de negocio del proyecto, declaracion de vision del proyecto
 2. Identificar al Scrum Master y los Stakeholders
 3. identificar al Equipo scrum
-4. Desarrollar las epicas: Historias de usuario grandes sin desarrollar
-5. Crear backlog priorizado del producto (Criterios de aceptación)
-6. Plan de lanzamiento: El equipo reviza las epicas en el backlog a desarrollar, un programa de implementación por fases, que se puede compartir pcon los stakehoders del proyecto.
+4. Desarrollar las epicas: Historias de usuario grandes sin desarrollar, amplias historiasd e usuario
+5. Crear backlog priorizado del producto: Se refinan las epicas, se estabklecen ciriterios de aceptacion
+6. Plan de lanzamiento: El equipo reviza las epicas en el backlog y desarrolla un programa de implementación por fases, que se puede compartir pcon los stakehoders del proyecto.
 
 > 2. Planificación y estimación
 
