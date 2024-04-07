@@ -268,3 +268,9 @@
 * Inputs: Scrum Core team, lista de tareas, duracion de sprint, scrumboard and backlog 
 * Herramientas: Sprint planing, se crea tambien el burndown chart usando las historias de usuario y lista de tareas
 * Outputs: backlog actualizado, scrumboard actualizado, burnup chart (Seguimiento del progreso de un proyecto scrum, cantidad de trabajo comppletado/Tiempo restante o burndown (Seguimiento del progreso de un proyecto scrum, cantidad de trabajo restante/Tiempo restante) indicacion de temperatura de los equipos.
+
+## Planning Poker 
+* Hace uso de la serie de fibonacci para estimar las historias de usuario (1 2 3 5 8 ...)
+* Debido a que la estimación que realiza una persona o un equipo completo respecto a estimar una tarea, se debe establecer un punto de referencia para establecer un nivel de estimación 
+
+## Implementación
