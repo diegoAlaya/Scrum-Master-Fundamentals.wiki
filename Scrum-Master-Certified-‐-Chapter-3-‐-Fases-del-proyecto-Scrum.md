@@ -182,14 +182,20 @@
 
 ## Iniciar
 
-* Crerar Vision del proyecto
+* **Crear Vision del proyecto**: Caso de negocio se revisa que servira de insipiracion para todo el proyecto. puede incluir:
+    1. Un caso de enegocio puede ser un documento estructurado o una simple delcaracion verbal que expresa la razond e inicio del poryecto
+    2. Puede ser formar y comprensivo o informal y breve
+    3. Un analisis FODA  o de frecha
+    4. Lista de riesgos
+    5. Estimaciones de tiempo, esfuerzo y costo
+    6. La **reunion de vision del proyecto** es una reunion con los PO, SM, Scrum team, PO chief y demas stakeholders. ayuda a identificar el contexto del negocio, requerimientos del negocio, expectativas de los stakeholders.
 
-* Identificar al Scrum Master and Stakeholders
+* **Identificar al Scrum Master and Stakeholders**: Se identifican a los intyeresados en el negocio usando criterios de seleccion. 
 
-* Formar el Equipo Scrum
+* **Formar el Equipo Scrum**: Normalmente es el PO el encargado de esto, pero tambien puede hacerlo con al ayuda del SM
 
-* Desarrollar epicas
+* **Desarrollar epicas**: La creacion de la vision del proyecto sirve de inspiracion para desarrollar las epicas.
 
-* Crear backlog priorizado del producto
+* **Crear backlog priorizado del producto**: Las epicas son refinadas y priorizadas para crear el backlog priorizado del proyecto, ademas de crear los creiterios de termino. 
 
-* PLanificar el lanzamiento
+* **PLanificar el lanzamiento**: El equipo Scrum revisa las historias de usuario en el backlog del producto, para desarrollar un crongrama de planificacion del lanzamiento, escenial para un porgama de implementacion por fases
