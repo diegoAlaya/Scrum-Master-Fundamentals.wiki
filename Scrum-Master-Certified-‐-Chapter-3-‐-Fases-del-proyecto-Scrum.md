@@ -228,3 +228,28 @@
     4. Metodo de prorizacion de lanzamiento: Son especificas a cada negocio, y generalmente son definidas por la alta generencia
     5. Outputs: Cronograma de lanzamiento, define cuales entregables seran entregados al cliente, asi como intervalos planificados y fechas de lanzamiento, algunas veces al final de uun sprint puede no haber un lanzamiento, si no que despues de algunas iteraciones de sprint
     6. Outputs: Duración del sprint, basado en los requerimientos y lanzamientos, el PO y el scrum tram deciden que tan largo debene ser los sprint del proyecto (**Time-box de 1 a 4 semanas**), recomendado 4 semanas, si los requisitos osn muy estables pueden ser de 6 semanas.
+
+## Planficación y estimación
+*  **Historias de usuario**: Usualmente escritas por el PO, diseñadas para asegurar que los requerimientos del cliente seran claramente representados y pueden ser entendidos por todas las partes
+* **Estimar las Historias de usuario**: Estimar el tiempo para completar dicha historia de usuario
+* **Confirmar historia ed usuario**: Compromiso de cumplimiento de la historia de usuario
+* **Identificar tareas**: Se divide la historia en tareas especificas
+* **Estimar las tareas**: Proceso opcional que implica la creacion de estimaciones de tareas
+* **Actualizar el sprint backlog**: DE ser posible el equipo detallas las tareas, estimaciones de tareas,
+
+* **Crear historias de usuario**:
+* Entradas: Scrum team base, Backlog priorizado, criterios de aceptacion, Personas, Definicion de listo (Criterios de una historia de usuario debe satisfacer, para que sea considerada para estimacion o inclusion dentro de un sprint).
+* Herramientas: user story writing expertise, el PO con su experencia y particion, desarrolla las historias de usuario
+* Salidas: Historias de usuario y Criterios de aceptación (Eliminar al ambiguedad).
+
+* **Herramientas de estimación**:
+* Wideband Delphi
+* Poker planning Poker
+* Fist five
+* Estimacion de afinidad
+
+* **Comprometer las historias de usuario**:
+* Inputs: Equipo base Scrum, Historia de usuario, duracuon sprint+
+* 
+
+
