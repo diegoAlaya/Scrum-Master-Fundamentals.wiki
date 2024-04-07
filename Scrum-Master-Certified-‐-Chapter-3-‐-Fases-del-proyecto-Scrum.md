@@ -189,12 +189,28 @@
     4. Lista de riesgos
     5. Estimaciones de tiempo, esfuerzo y costo
     6. La **reunion de vision del proyecto** es una reunion con los PO, SM, Scrum team, PO chief y demas stakeholders. ayuda a identificar el contexto del negocio, requerimientos del negocio, expectativas de los stakeholders.
+    7. La Vision del proyuecto debe enfocarse en el problema y no en la solucion
 
-* **Identificar al Scrum Master and Stakeholders**: Se identifican a los intyeresados en el negocio usando criterios de seleccion. 
+* **Identificar al Scrum Master and Stakeholders**: Se identifican a los intyeresados en el negocio usando criterios de seleccion.
+    1. Inputs: PO and Vision del proyecto
+    2. Criterios de seleccion
+    3. SM: **Habilidades para resolver problemas** (Experiencia necesario para eliminar impedimentos que enfrente el scrum team), **Disponibilidad** (Programar, supervisar y organizar varias reuniones), **Comprometido** (Compromiso para asegurar que el scrum team cuente con el arpopiado ambiente de trabajo) y **Estilo de liderazgo de apoyo**
+    4. outputs: Identificacion del SM and business stakeholders.
+    5. Es responsabilida del PO identificar o buscar un SM
+    6. business stakeholders: Termino que incluye a clientes, usuarios, Patroncinadores, frecuentemente interactuan con el scrum team e ingfluyen el proyec 
 
 * **Formar el Equipo Scrum**: Normalmente es el PO el encargado de esto, pero tambien puede hacerlo con al ayuda del SM
+    1. Inputs: PO, SM, Vision del proyecto
+    2. Son indepndient4es, auto motivados, enfocados en el cliente, responsables y colaboradores 
+    3. EL scrum team, tambien llamado desarrolladores es un grupo de personas repsonsable de, entender los requerimientos del negocio, estimar las historias de usuario y crear los entregables del proyecto
 
 * **Desarrollar epicas**: La creacion de la vision del proyecto sirve de inspiracion para desarrollar las epicas.
+    1. Inputs: Scrum team, PO, SM (SDcrum tema Core)
+    2. Escritas en las etpas iniciales del proyecto
+    3. FUncionalidades de alto nivel o productos, con descripciones y rquerimientos son ampliamente definidos
+    4. Historias de usuario son refinar en el backlog
+    5. las epicas son fragmentdas en pequeñas o historias de usuarios mas granulares, estas son simples, cortas y faciles de implementar o tambien llamdas, tareas para completar en el sprint
+    6. Se crean las "personas" o prototipos, personajes definidos para representar a la mayoria de los usuarios u otros stakeholders que no usaran el producto final, son creados para identificar las necesarias del usuario final, ayuuda a enteder mejor a los usuario.
 
 * **Crear backlog priorizado del producto**: Las epicas son refinadas y priorizadas para crear el backlog priorizado del proyecto, ademas de crear los creiterios de termino. 
 
