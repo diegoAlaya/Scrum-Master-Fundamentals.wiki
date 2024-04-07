@@ -250,6 +250,21 @@
 
 * **Comprometer las historias de usuario**:
 * Inputs: Equipo base Scrum, Historia de usuario, duracuon sprint+
-* 
+* El equipo compromete que puede completar el siguiente sprint en funcion de la velocidad
 
+* **Identificar tareas**
+* Inputs: Scrum core, Historia de usuario, comprometida, criterios de aceptacion, Sprint planning, Lista de tareas, Scrumboard actualizado
+* Herramientas: Sprint planing (2 horas por cada semana de duracion sprint)
+* Outputs: Lista de tareas, descripcion de cada tarea, actividades
+* Outputs: Scrumboard actualizado
 
+* **Estimar tareas**
+* Inputs: scrum core, task list, historias de usuario con criterio de aceptacion
+* Herramientas: sprint planning, y metodos en general, los mismo para estimar las historias de usuario
+* Outputs: Lista de tareas actualizado con los esfuerzo estimados  
+* Outputs: Scrumboard actualizado
+
+* **Actualizacion de sprint backlog**
+* Inputs: Scrum Core team, lista de tareas, duracion de sprint, scrumboard and backlog 
+* Herramientas: Sprint planing, se crea tambien el burndown chart usando las historias de usuario y lista de tareas
+* Outputs: backlog actualizado, scrumboard actualizado, burnup chart (Seguimiento del progreso de un proyecto scrum, cantidad de trabajo comppletado/Tiempo restante o burndown (Seguimiento del progreso de un proyecto scrum, cantidad de trabajo restante/Tiempo restante) indicacion de temperatura de los equipos.
