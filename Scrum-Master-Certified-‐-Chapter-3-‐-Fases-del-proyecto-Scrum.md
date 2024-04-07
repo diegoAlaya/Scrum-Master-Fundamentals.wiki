@@ -221,4 +221,10 @@
     6. Criterios de aceptacion: Es un set de reglas que son aplicadas a todas las historias de usuario. es importante tener una definicion clara de termino para eliminar las ambiguedades.
     7. Definicion de listo
 
-* **PLanificar el lanzamiento**: El equipo Scrum revisa las historias de usuario en el backlog del producto, para desarrollar un crongrama de planificacion del lanzamiento, escenial para un porgama de implementacion por fases
+* **Planificar el lanzamiento**: El equipo Scrum revisa las historias de usuario en el backlog del producto, para desarrollar un crongrama de planificacion del lanzamiento, escenial para un porgama de implementacion por fases
+    1. Inputs: Scrum temma core, stakeholders, Vision del proyecto, backlog, Criterios de terminado
+    2. Sesion de planificacion de lanzamiento: Plan para definir cuando una serie de funcionalidades o productos seran entregadas al cliente.
+    3. Hacer saber al scrum team el calendario de lanzamientos y entregas del producto que estan desarrollando, para póder alinearse con las expectativas del PO y/o mas relevantemente patrocinadores
+    4. Metodo de prorizacion de lanzamiento: Son especificas a cada negocio, y generalmente son definidas por la alta generencia
+    5. Outputs: Cronograma de lanzamiento, define cuales entregables seran entregados al cliente, asi como intervalos planificados y fechas de lanzamiento, algunas veces al final de uun sprint puede no haber un lanzamiento, si no que despues de algunas iteraciones de sprint
+    6. Outputs: Duración del sprint, basado en los requerimientos y lanzamientos, el PO y el scrum tram deciden que tan largo debene ser los sprint del proyecto (**Time-box de 1 a 4 semanas**), recomendado 4 semanas, si los requisitos osn muy estables pueden ser de 6 semanas.
