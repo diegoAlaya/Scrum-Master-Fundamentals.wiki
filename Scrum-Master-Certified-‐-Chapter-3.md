@@ -174,7 +174,7 @@
 
 87. **Técnica de Delphi de Banda Ancha** El Wideband Delphi es una técnica de estimación basada en grupo para determinar la cantidad de trabajo necesario y el tiempo que tardará en completarse. Los individuos en el equipo proporcionan estimaciones anónimas para cada artículo y las estimaciones iniciales se trazan en una gráfica. Posteriormente, el equipo analiza los factores que influyeron en sus estimaciones y proceden a una segunda ronda de estimación. Este proceso se repite hasta que las estimaciones de los individuos quedan cerca una de la otra y se puede llegar a un consenso para la estimación final.
 
-88. **Tres Preguntas Diarias** "Las tres preguntas diarias se utilizan en el Daily Standup, facilitada por el Scrum Master, donde cada miembro del Equipo Scrum brinda información en forma de respuesta a tres preguntas específicas: _1. ¿Qué he hecho desde la última reunión?_ 2._ ¿Qué tengo planeado hacer antes de la siguiente reunión?_ 3. _¿Qué impedimentos u obstáculos (si los hubiera) estoy enfrentando actualmente?"_
+88. **Tres Preguntas Diarias** "Las tres preguntas diarias se utilizan en el Daily Standup, facilitada por el Scrum Master, donde cada miembro del Equipo Scrum brinda información en forma de respuesta a tres preguntas específicas: _1. ¿Qué he hecho desde la última reunión?_ _2. ¿Qué tengo planeado hacer antes de la siguiente reunión?_ 3. _¿Qué impedimentos u obstáculos (si los hubiera) estoy enfrentando actualmente?"_
 
 89. **Velocidad del Sprint** La velocidad del sprint es la velocidad en la que el equipo puede completar el trabajo en un sprint. Por lo general se expresa en las mismas unidades que se utilizan para la estimación, normalmente en puntos de historia o tiempo ideal.
 
