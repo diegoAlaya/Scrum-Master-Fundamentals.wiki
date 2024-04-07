@@ -217,7 +217,8 @@
     2. Metodo de prorizacion de historias de usuario: derivado del esquema MOSCOW; "Debe tener", "Deberia tener", "Podria tener" y "no tendra"
     3. Metodo Comparacion de pares: Se toman todas las historias de de usuario de manera independiente y se comparan para formar el backlog, se va decidiendo cual es mas importante al ir comparando de dos en dos
     4. Metodo de los 100 puntos: VOtacion de puntos de cada historia
-    5. s
-
+    5. El backlog se basa en: Valor (entrega de los productos de mayor valor, Riesgo y dependencias
+    6. Criterios de aceptacion: Es un set de reglas que son aplicadas a todas las historias de usuario. es importante tener una definicion clara de termino para eliminar las ambiguedades.
+    7. Definicion de listo
 
 * **PLanificar el lanzamiento**: El equipo Scrum revisa las historias de usuario en el backlog del producto, para desarrollar un crongrama de planificacion del lanzamiento, escenial para un porgama de implementacion por fases
