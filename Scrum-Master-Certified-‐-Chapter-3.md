@@ -20,25 +20,25 @@
 
 10. **Conocimientos de Relato de las Historias de Usuario** El Product Owner ,basado en su interacción con los stakeholders, conocimiento del negocio y la experiencia propia, al igual que las aportaciones del equipo, desarrolla Historias de los usuarios que forman el Prioritized Product Backlog inicial para el proyecto.
 
-11. Conocimientos del Equipo Conocimientos del Equipo se refiere a la experiencia de los del Scrum Team Members para comprender los Historias de los usuarios y las tareas en el Sprint Backlog con el fin de crear los entregables finales. Conocimientos del Equipo se utiliza para evaluar las entradas necesarias para ejecutar la obra prevista del proyecto
+11. **Conocimientos del Equipo** Conocimientos del Equipo se refiere a la experiencia de los del Scrum Team Members para comprender los Historias de los usuarios y las tareas en el Sprint Backlog con el fin de crear los entregables finales. Conocimientos del Equipo se utiliza para evaluar las entradas necesarias para ejecutar la obra prevista del proyecto
 
-12. Contenido del Lanzamiento Esto consiste en la información esencial acerca de los entregables que puede ayudar al Equipo de Apoyo al Cliente.
+12. **Contenido del Lanzamiento** Esto consiste en la información esencial acerca de los entregables que puede ayudar al Equipo de Apoyo al Cliente.
 
-13. Convocar Scrum de Scrums En este proceso los representantes Scrum Master o Scrum Team convocaran para el Scrum de Scrum reuniones a intervalos predeterminados, o cuando sea necesario para colaborar y rastrear sus respectivos avances, obstáculos y dependencias a través de equipos.
+13. **Convocar Scrum de Scrums** En este proceso los representantes Scrum Master o Scrum Team convocaran para el Scrum de Scrum reuniones a intervalos predeterminados, o cuando sea necesario para colaborar y rastrear sus respectivos avances, obstáculos y dependencias a través de equipos.
 
 14. Cordinación de Mejor Equipo Facilita la coordinación de trabajo entre varios Scrum Team.. Esto es especialmente importante cuando hay tareas que impliquen dependencias entre equipos. Esto expone rápidamente incompatibilidades y discrepancias entre el trabajo y los resultados de los diferentes equipos. Este foro también les da a los equipos la oportunidad de mostrar sus logros y dar retroalimentación a los otros equipos.
 
-15. Cordinación de Mejor Equipo Facilita la coordinación de trabajo entre varios Scrum Team.. Esto es especialmente importante cuando hay tareas que impliquen dependencias entre equipos. Esto expone rápidamente incompatibilidades y discrepancias entre el trabajo y los resultados de los diferentes equipos. Este foro también les da a los equipos la oportunidad de mostrar sus logros y dar retroalimentación a los otros equipos.
+15. **Cordinación de Mejor Equipo** Facilita la coordinación de trabajo entre varios Scrum Team.. Esto es especialmente importante cuando hay tareas que impliquen dependencias entre equipos. Esto expone rápidamente incompatibilidades y discrepancias entre el trabajo y los resultados de los diferentes equipos. Este foro también les da a los equipos la oportunidad de mostrar sus logros y dar retroalimentación a los otros equipos.
 
-16. Crear Entregables Crear Entregables es el proceso en el que el Scrum Equipo trabaja en las tareas del Sprint Backlog para crearSprint Entregables
+16. **Crear Entregables** Crear Entregables es el proceso en el que el Scrum Equipo trabaja en las tareas del Sprint Backlog para crearSprint Entregables
 
-17. Crear Historias de Usuarios En este proceso, los Historias de los usuarios y susHistoria de usuario Criterios de aceptaciónson creados. Historias de los usuarios on generalmente escritos por el Product Owner oy están diseñados para asegurar que los requisitos del cliente estén claramente representados y puedan ser plenamente comprendidos por todos los stakeholders s.
+17. **Crear Historias de Usuarios** En este proceso, los Historias de los usuarios y susHistoria de usuario Criterios de aceptaciónson creados. Historias de los usuarios on generalmente escritos por el Product Owner oy están diseñados para asegurar que los requisitos del cliente estén claramente representados y puedan ser plenamente comprendidos por todos los stakeholders s.
 
-18. Crear la Lista de Pendientes de Sprint En este proceso, el Core Team de lleva a cabo un Sprint planificación Reuniones donde el grupo crea un Sprint Backlog que contiene todas las tareas que deben completarse en elSprint.
+18. **Crear la Lista de Pendientes de Sprint** En este proceso, el Core Team de lleva a cabo un Sprint planificación Reuniones donde el grupo crea un Sprint Backlog que contiene todas las tareas que deben completarse en elSprint.
 
-19. Crear la Lista de Pendientes del Producto En este proceso se refinan y elaboran los Epic(s) y luego se priorizan para crear unPriorizada product backlog para el proyecto.Los Hecho Criterios también se establecen en este punto.
+19. **Crear la Lista de Pendientes del Producto** En este proceso se refinan y elaboran los Epic(s) y luego se priorizan para crear unPriorizada product backlog para el proyecto.Los Hecho Criterios también se establecen en este punto.
 
-20. Crear la Visión del Producto En este proceso, el Proyecto Negocios casoes revisado para crear un Proyecto Visión Declaraciónque servirá de inspiración y proporcionará un enfoque de todo el proyecto.El Product Owner se identifica en este proceso.
+20. **Crear la Visión del Producto** En este proceso, el Proyecto Negocios casoes revisado para crear un Proyecto Visión Declaraciónque servirá de inspiración y proporcionará un enfoque de todo el proyecto.El Product Owner se identifica en este proceso.
 
 21. Crear Tareas En este proceso, los Aprobado, Estimado, and Comprometidos Historias de los usuarios se dividen en tareas específicas y se compilan en un Lista de tareas.A menudo, un Planificación de tareas Reuniones convocará para llevarlo a cabo.
 
