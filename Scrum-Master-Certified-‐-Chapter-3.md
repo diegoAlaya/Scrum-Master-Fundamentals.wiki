@@ -26,7 +26,7 @@
 
 13. **Convocar Scrum de Scrums** En este proceso los representantes Scrum Master o Scrum Team convocaran para el Scrum de Scrum reuniones a intervalos predeterminados, o cuando sea necesario para colaborar y rastrear sus respectivos avances, obstáculos y dependencias a través de equipos.
 
-14. Cordinación de Mejor Equipo Facilita la coordinación de trabajo entre varios Scrum Team.. Esto es especialmente importante cuando hay tareas que impliquen dependencias entre equipos. Esto expone rápidamente incompatibilidades y discrepancias entre el trabajo y los resultados de los diferentes equipos. Este foro también les da a los equipos la oportunidad de mostrar sus logros y dar retroalimentación a los otros equipos.
+14. **Cordinación de Mejor Equipo** Facilita la coordinación de trabajo entre varios Scrum Team.. Esto es especialmente importante cuando hay tareas que impliquen dependencias entre equipos. Esto expone rápidamente incompatibilidades y discrepancias entre el trabajo y los resultados de los diferentes equipos. Este foro también les da a los equipos la oportunidad de mostrar sus logros y dar retroalimentación a los otros equipos.
 
 15. **Cordinación de Mejor Equipo** Facilita la coordinación de trabajo entre varios Scrum Team.. Esto es especialmente importante cuando hay tareas que impliquen dependencias entre equipos. Esto expone rápidamente incompatibilidades y discrepancias entre el trabajo y los resultados de los diferentes equipos. Este foro también les da a los equipos la oportunidad de mostrar sus logros y dar retroalimentación a los otros equipos.
 
