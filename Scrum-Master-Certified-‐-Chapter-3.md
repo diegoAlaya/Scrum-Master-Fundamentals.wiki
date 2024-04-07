@@ -1,24 +1,24 @@
 ## Glosario
 
-1.** Acuerdo de Entregables Funcionales** Entregas que cumplen con los Criterios de Aceptación reciben el cierre de negocio y la aprobación formal por parte del el client del patrocinador.
+1. **Acuerdo de Entregables Funcionales** Entregas que cumplen con los Criterios de Aceptación reciben el cierre de negocio y la aprobación formal por parte del el client del patrocinador.
 
 2. **Análisis de Brechas** Análisis de Brechas es una técnica que se utiliza para comparar el verdadero estado actual, con algún estado deseado y para determinar la forma de acortar la distancia entre ellos.
 
-3. Análisis de Kano El análisis de Kano fue desarrollado en 1984 por Noriaki Kano y consiste en clasificar las características o requisitos en cuatro categorías con base en las preferencias del cliente: Calidad atractiva (Exciters/Delighters), Calidad unidimensional (Satisfiers), Calidad requerida (Dissatisfiers), Calidad indiferente (Indifferent)
+3. **Análisis de Kano** El análisis de Kano fue desarrollado en 1984 por Noriaki Kano y consiste en clasificar las características o requisitos en cuatro categorías con base en las preferencias del cliente: Calidad atractiva (Exciters/Delighters), Calidad unidimensional (Satisfiers), Calidad requerida (Dissatisfiers), Calidad indiferente (Indifferent)
 
-4. Análisis del valor ganado El análisis del valor ganado (AVG) analiza el verdadero rendimiento del proyecto en comparación al rendimiento planeado en un punto previsto. Mide las variaciones actuales en el cronograma del proyecto, así como el costo de funcionamiento y prevé del costo final con base en el rendimiento actual determinado.
+4. **Análisis del valor ganado** El análisis del valor ganado (AVG) analiza el verdadero rendimiento del proyecto en comparación al rendimiento planeado en un punto previsto. Mide las variaciones actuales en el cronograma del proyecto, así como el costo de funcionamiento y prevé del costo final con base en el rendimiento actual determinado.
 
-5. Análisis SWOT SWOTes un enfoque estructurado para la planificación que ayuda a evaluar las fortalezas, debilidades, oportunidades y amenazas relacionados con un proyecto.Este tipo de análisis ayuda a identificar tanto los factores internos como externos que podrían afectar el proyecto.
+5. **Análisis SWOT** SWOTes un enfoque estructurado para la planificación que ayuda a evaluar las fortalezas, debilidades, oportunidades y amenazas relacionados con un proyecto.Este tipo de análisis ayuda a identificar tanto los factores internos como externos que podrían afectar el proyecto.
 
-6. Aprobar, Estimar y Comprometerse a las Historias de los Usuarios En este proceso el Product Owner aprueba los Historias de los usuarios para un sprint. Luego, el scrum master y Scrum Team estiman el esfuerzo necesario para desarrollar la funcionalidad descrita en cada historia de usuario .Por último, el Scrum Team se compromete a entregar los requisitos explícitos por el cliente en forma deAprobado, Estimado and Comprometidos Historias de los usuarios.
+6. **Aprobar, Estimar y Comprometerse a las Historias de los Usuarios** En este proceso el Product Owner aprueba los Historias de los usuarios para un sprint. Luego, el scrum master y Scrum Team estiman el esfuerzo necesario para desarrollar la funcionalidad descrita en cada historia de usuario .Por último, el Scrum Team se compromete a entregar los requisitos explícitos por el cliente en forma deAprobado, Estimado and Comprometidos Historias de los usuarios.
 
-7. Chief Product Owner En los grandes proyectos, el Chief Product Owner prepara y refina el backlog priorizado del producto en el proyecto. Es responsable de coordinar el trabajo de múltiples Product Owners. Los Product Owners, a su vez, se encargan de administrar sus respectivas partes en el backlog priorizado del producto.
+7. **Chief Product Owner** En los grandes proyectos, el Chief Product Owner prepara y refina el backlog priorizado del producto en el proyecto. Es responsable de coordinar el trabajo de múltiples Product Owners. Los Product Owners, a su vez, se encargan de administrar sus respectivas partes en el backlog priorizado del producto.
 
-8. Chief Scrum Master En los grandes proyectos, el Chief Scrum Master es responsable de moderar las reuniones de Scrum de Scrums (SoS) y eliminar los impedimentos que afectan a los varios equipos.
+8. **Chief Scrum Master** En los grandes proyectos, el Chief Scrum Master es responsable de moderar las reuniones de Scrum de Scrums (SoS) y eliminar los impedimentos que afectan a los varios equipos.
 
-9. Comparación por pares (Paired Comparison) La comparación por pares es una técnica donde se prepara una lista de todas las historias de usuario en el backlog priorizado del producto. Después, cada historia de usuario se tomará en forma individual con otras historias en la lista, una a la vez. Cada vez que se comparan dos historias de usuario, se decide cuál es más importante. Por medio de este proceso, se puede generar una lista priorizada de historias de usuario.
+9. **Comparación por pares (Paired Comparison)** La comparación por pares es una técnica donde se prepara una lista de todas las historias de usuario en el backlog priorizado del producto. Después, cada historia de usuario se tomará en forma individual con otras historias en la lista, una a la vez. Cada vez que se comparan dos historias de usuario, se decide cuál es más importante. Por medio de este proceso, se puede generar una lista priorizada de historias de usuario.
 
-10. Conocimientos de Relato de las Historias de Usuario El Product Owner ,basado en su interacción con los stakeholders, conocimiento del negocio y la experiencia propia, al igual que las aportaciones del equipo, desarrolla Historias de los usuarios que forman el Prioritized Product Backlog inicial para el proyecto.
+10. **Conocimientos de Relato de las Historias de Usuario** El Product Owner ,basado en su interacción con los stakeholders, conocimiento del negocio y la experiencia propia, al igual que las aportaciones del equipo, desarrolla Historias de los usuarios que forman el Prioritized Product Backlog inicial para el proyecto.
 
 11. Conocimientos del Equipo Conocimientos del Equipo se refiere a la experiencia de los del Scrum Team Members para comprender los Historias de los usuarios y las tareas en el Sprint Backlog con el fin de crear los entregables finales. Conocimientos del Equipo se utiliza para evaluar las entradas necesarias para ejecutar la obra prevista del proyecto
 
