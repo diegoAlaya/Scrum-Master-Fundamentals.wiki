@@ -179,3 +179,17 @@
 89. **Velocidad del Sprint** La velocidad del sprint es la velocidad en la que el equipo puede completar el trabajo en un sprint. Por lo general se expresa en las mismas unidades que se utilizan para la estimación, normalmente en puntos de historia o tiempo ideal.
 
 90. **Visión de la Empresa** El comprender la visión de la empresaayuda a que el project mantenga su enfoque en los objetivos de la organización y en el potencial de la empresa.El product owner puede usar el Visión de la Empresa para crear el Proyecto Visión Declaración1
+
+## Iniciar
+
+* Crerar Vision del proyecto
+
+* Identificar al Scrum Master and Stakeholders
+
+* Formar el Equipo Scrum
+
+* Desarrollar epicas
+
+* Crear backlog priorizado del producto
+
+* PLanificar el lanzamiento
