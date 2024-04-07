@@ -46,7 +46,7 @@
 
 23. **Criterio de Terminado** Criterio de Terminado es un conjunto de reglas que se aplican a todos los Historias de los usuarios.Una definición clara deDonees crítica, ya que elimina la ambigüedad de los requisitos y ayuda a que el equipo se adhiera a las normas de calidad obligatorias.Esta clara definición se utiliza para crear losDone criteria,que son un resultado delprocesode Crear Priorizada Product Backlogo.Un Historia de usuario se considera hecho cuando es aprobadado por el Product Owner oquien lo juzga basado en el Criterio de Terminado y los Historia de usuario Criterios de aceptación
 
-24. Criterios de Estimación El principal objetivo del uso de los criterios de estimación es mantener tamaños relativos de estimación y minimizar la necesidad de volver a estimar. Los criterios de estimación pueden expresarse de muchas formas. Dos ejemplos comunes son los puntos de historia y el tiempo ideal.
+24. **Criterios de Estimación** El principal objetivo del uso de los criterios de estimación es mantener tamaños relativos de estimación y minimizar la necesidad de volver a estimar. Los criterios de estimación pueden expresarse de muchas formas. Dos ejemplos comunes son los puntos de historia y el tiempo ideal.
 
 25. **Cronograma de Planificación del Lanzamiento** Un Cronograma de Planificación del Lanzamiento uno de los resultados más importantes delprocesode Realizar Cronograma de Planificación del Lanzamiento. A Cronograma de Planificación del Lanzamiento, indica que entregas van a ser despachados a los clientes,junto con intervalos planificados, y fechas para los lanzamientos.Puede ser que no haya un lanzamiento previsto a finalesde cada iteración Sprint.
 
