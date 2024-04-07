@@ -212,6 +212,12 @@
     5. las epicas son fragmentdas en pequeñas o historias de usuarios mas granulares, estas son simples, cortas y faciles de implementar o tambien llamdas, tareas para completar en el sprint
     6. Se crean las "personas" o prototipos, personajes definidos para representar a la mayoria de los usuarios u otros stakeholders que no usaran el producto final, son creados para identificar las necesarias del usuario final, ayuuda a enteder mejor a los usuario.
 
-* **Crear backlog priorizado del producto**: Las epicas son refinadas y priorizadas para crear el backlog priorizado del proyecto, ademas de crear los creiterios de termino. 
+* **Crear backlog priorizado del producto**: Las epicas son refinadas y priorizadas para crear el backlog priorizado del proyecto, ademas de crear los creiterios de termino.
+    1. Inputs: Scruym Team Core, epicas, personas (Prototipo)
+    2. Metodo de prorizacion de historias de usuario: derivado del esquema MOSCOW; "Debe tener", "Deberia tener", "Podria tener" y "no tendra"
+    3. Metodo Comparacion de pares: Se toman todas las historias de de usuario de manera independiente y se comparan para formar el backlog, se va decidiendo cual es mas importante al ir comparando de dos en dos
+    4. Metodo de los 100 puntos: VOtacion de puntos de cada historia
+    5. s
+
 
 * **PLanificar el lanzamiento**: El equipo Scrum revisa las historias de usuario en el backlog del producto, para desarrollar un crongrama de planificacion del lanzamiento, escenial para un porgama de implementacion por fases
