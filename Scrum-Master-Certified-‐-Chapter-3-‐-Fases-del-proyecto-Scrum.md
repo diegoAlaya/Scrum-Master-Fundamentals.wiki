@@ -274,3 +274,18 @@
 * Debido a que la estimación que realiza una persona o un equipo completo respecto a estimar una tarea, se debe establecer un punto de referencia para establecer un nivel de estimación 
 
 ## Implementación
+* Relacioando con la fase de ejecucion de tareas y actividades para crear el producto del proyecto
+1. Crear entregables, se utiliza el scrumboard para dar seguimiento al trabajo
+    1. Inputs: equipo scrum, PO y SM, backlog (en un scrumboard), scrumboard. El SM debe registrar formalmente los impedimentos en el Impediment log, donde puedan ser revisadas en las daily y en los sprint review.
+    2. Tools: Esperiencia del equipo (Capacidad de entender las historias de usuario), el equipo debe evaluar las entradas a fin de ejecutar el trabajo planificado.
+    3. Outputs: Entregables del sprint, scrumboard actualizado (al final de sprint el scrum board se reinicia), impediment log se actualizado
+ 
+2. Realizar la reunion daily
+    1. Inputs: Scrum team (Interfuncionales y atuo organizados), Scrum Master (Guia Facilita y enseña las practicas de scrum). Scrumboard
+    2. Tools: Daily (time-box 15min). todo el equipo debe tener comprension de la situacion de trabajo.
+    3. Outputs: Sprint burndown chart (Cantidad de trabajo pendiente), Sprint Bunup chart (Trabajo concluido), Impediment log (Deben identificarse, resolverse y eliminarse, pueden ser externo o internos), scrumboard actualizado
+ 
+3. Refinar el priorized product backlog
+    1. Inputs: Scrum core base, backlog priorizado, Stakeholdrs del negocio
+    2. Tools: Reunion de backlog priorizado del producto
+    3. Outputs: backlog priorizado actualizado (Re-priorizaciones, nuevos requerimientos, nuevos riesgos, Historias de usuarios actualizadas)
