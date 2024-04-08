@@ -317,7 +317,7 @@
 > **Entregables aceptados**: Crear potenciables entregados. : si un entregable es rechazado se lleva al siguente sprint, esto en general no es muy deseable, ya que primordialmente es que los entregables cumplan con los criterios de aceptacion.
 
 
-** Retrospectiva Meeting**
+**Retrospectiva Meeting**
 1. Inputs:
 > **Scrum Master**: Facilitador y lider servicial.
 
