@@ -286,6 +286,55 @@
     3. Outputs: Sprint burndown chart (Cantidad de trabajo pendiente), Sprint Bunup chart (Trabajo concluido), Impediment log (Deben identificarse, resolverse y eliminarse, pueden ser externo o internos), scrumboard actualizado
  
 3. Refinar el priorized product backlog
-    1. Inputs: Scrum core base, backlog priorizado, Stakeholdrs del negocio
+    1. Inputs: Scrum team base, backlog priorizado, Stakeholdrs del negocio
     2. Tools: Reunion de backlog priorizado del producto
     3. Outputs: backlog priorizado actualizado (Re-priorizaciones, nuevos requerimientos, nuevos riesgos, Historias de usuarios actualizadas)
+
+## Revisión y Retrospectiva
+* Concierne a la fase donde se revisan los entregables y el trabajo que fue hecho y determina el camino para mejorar las practicas y metodos usados para hacer el trabajo
+* En algunas organizaciones mas grandes puede incluir las **reuniones scrum a scrum**
+1. **Demostrar y validar el sprint (Sprint review)**, el equipo scrum valida los entregables ante el PO y stakeholders 
+2. **Retrospectiva del sprint**, el scrum master y el team se reunen y se documentan las leccionesa aprendidas y mejoras para implememtarlas en los sgtes sprints.
+
+**Demostrar y validar**
+1. Inputs:
+> **Scrum team base**
+
+> **Entregables del sprint**: Al final de cada sprint se completa un incremento o entregable, este debe tener todas lac caracterizticas definindas en la historia de usuario, incluidas en el sprint
+
+> **Sprint backlog**: Lista de tareas ejecutadas por el team en el sprint proximo 
+
+> **Criterio de terminado**: conjunto de reglas  que aplican a todas las historias de usuario, el PO la aprueba la historia de usuario, con base a los criterios de terminado y criterios de aceptacion de la historia de usuario
+
+> **Historias de usuario y Criterios de aceptacion**: Las historias de usuario pueden ser subjetivas, los criterios de acepetacion pueden darle objetividad. El SM debe asegurar que el PO no cambie los criterios a mitad de sprint, asi como el tema debe asegurar que los criterios definidos sean adecuados para la historia de usuario. 
+
+2. Tools: 
+> **Sprint Review**: Al final de cada sprint, el tema demuestra logros  del sprint incluidas las nuevas funcionalidades o productos creados. Brinda una oportunidad para que el PO y los stakeholders inspecciones que ha sido completado hasta ese momento y si es necesario realizar cambios en el proyecto o en los procesos en sprints posteriores
+
+> **Aceptación/Rechazo de la historia de usuario**
+
+3. Outputs:
+> **Entregables aceptados**: Crear potenciables entregados. : si un entregable es rechazado se lleva al siguente sprint, esto en general no es muy deseable, ya que primordialmente es que los entregables cumplan con los criterios de aceptacion.
+
+
+** Retrospectiva Meeting**
+1. Inputs:
+> **Scrum Master**: Facilitador y lider servicial.
+
+> **Scrum team**.
+
+2. Tools
+> **Reunion retrospectiva**: Un miembro del equipo actua de secretario, y documenta la reunion. es escencial que sea en un entorno abierto y relajado. lo que salio bien y lo que salio mal. Objetivos primarios; _Mejores practicas_, _Mejoras de procesos_, _Problemas de procesos y cuellos de botella_
+
+3. Outputs:
+> Lista de accionables para que equipo para hacer frentea problemas con mejoras
+
+
+
+
+
+
+
+
+
+
