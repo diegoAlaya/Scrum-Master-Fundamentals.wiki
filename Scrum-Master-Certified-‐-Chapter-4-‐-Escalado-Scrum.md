@@ -43,5 +43,13 @@
 ![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/e6c2bd7d-68ec-485e-ab76-6be94272080e)
 
 ## Transición a Scrum
+* **EnfoqueTop-down**
+> La comunicacion se transmite ampliamente, existe una iniciativa para informar acerca del cambio a todas las  personas involucradas.
 
-* 
+* **Enfoque Bottom-up**
+> Aqui el cambio se introduce en el nivel bajo y despues asciende
+
+* En general los eruditos del Scrum consideran que este enfoque es mejor, pero los scrum master a la gora de implementar la transicion deben estudiar la naturaleza de la empresa u optar por una mezcla de los enfoques.
+
+## Mapeo de Roles Tradicionales a Scrum
+
