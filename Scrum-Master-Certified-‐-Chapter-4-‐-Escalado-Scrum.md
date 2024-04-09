@@ -58,3 +58,9 @@
 4. Administrar las expectativas de los socios
 
 * EL patrocinador, es otro socio importante, ya que aporta los recursos, por lo general este le interesa mas los resultados financieros finales.
+
+## Importancia De Apoyo Ejecutivo
+* Importante mantener el apoyo de los ejecutivos ya que ellos son los que disponen de los recursos claves para los proyectos.
+
+1. Comunicarse regularmente con ellos
+2. Informar de los progresos asi como tambien del problemas o retrasos, asi minimizar el impacto
