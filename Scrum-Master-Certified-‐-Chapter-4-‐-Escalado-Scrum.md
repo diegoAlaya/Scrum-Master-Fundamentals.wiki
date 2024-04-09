@@ -33,5 +33,15 @@
 
 > Definicion de cierto lineamientos como temas de seguridad o gobernanza que deben cumplir los equipos, estandares de seguridad en la industria especifica
 
-## Reunión de Scrum a Scrum
+## Reunión de Scrum a Scrum (SoS)
+* Reuniones entre equipos, los miembros discuten los progresos, problemas y actividades entre equipos, similar al formato de la daily, frecuentemente puede ser predeterminada conintervalos de tiempo 
+
+* La reunion de Scrum a Scrum es importante para el escalamiento de proyectos. Esta reunion es por lo general pfacilitada por el jefe Scrum Master (Coordinacion e integracion entre equipos)
+
+* En caso de algun SOS se puede solicitar lo llamado Scrum of Scrum of Scrum. Se debe evaluar la realizacion de esta reunion ya que puede agregar un nivel logistico considerablemnte complejo
+
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/e6c2bd7d-68ec-485e-ab76-6be94272080e)
+
+## Transición a Scrum
+
 * 
