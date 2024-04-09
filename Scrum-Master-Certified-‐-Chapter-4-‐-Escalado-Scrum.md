@@ -51,5 +51,10 @@
 
 * En general los eruditos del Scrum consideran que este enfoque es mejor, pero los scrum master a la gora de implementar la transicion deben estudiar la naturaleza de la empresa u optar por una mezcla de los enfoques.
 
-## Mapeo de Roles Tradicionales a Scrum
+## El Mantenimiento De Los Grupos De Interés De Mejora
+1. Asegurar la colaboracion efecitva y la participación de los socios den el proyecto
+2. Evaluar continuamente el impacto en el negocio
+3. mantener la comunicacion regular con los socios
+4. Administrar las expectativas de los socios
 
+* EL patrocinador, es otro socio importante, ya que aporta los recursos, por lo general este le interesa mas los resultados financieros finales.
