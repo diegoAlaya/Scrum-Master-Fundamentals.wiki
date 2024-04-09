@@ -330,6 +330,17 @@
 > Lista de accionables para que equipo para hacer frentea problemas con mejoras
 
 ## Crear planificacion de liberación
+1. **Enviar entregables**: Los entregables son enviados a los stakeholders relevantes.
+
+2. **Retrospectiva de lanzamiento**: Se conclutye el proyecto, los stakeholders y los miembros de equipo principal se reunien para hacer retrospectiva del proyecto, identificar y documenta e internalizart las lecciones aprendidas.
+
+* Diagrama de inputs, herramientas y outputs de los procesos de liberacion
+![image](https://github.com/diegoAlaya/Scrum-Master-Fundamentals/assets/90165804/33033a26-0caf-4908-ace8-728a75276366)
+
+* Cronograma de planificación de entregas (Release Schedule): Establece que entregables se entregaran a los clientes, juntos con los intervalos planificados y las fechas de lanzamiento. es probable que exista un lanzamiento al al final de cada sprint, o incluso despues de terminar un grupo de iteraciones de sprintr
+
+* Acuerdos de entregables funcionales: Acuerdos formales aprobados por el cliente o el patrocinador, las compañias por lo general definen los cirteriosde aceptacion de entregas.
+
 
 
 
