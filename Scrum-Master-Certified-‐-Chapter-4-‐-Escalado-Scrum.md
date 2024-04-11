@@ -1,3 +1,5 @@
+## Glosario
+1. **Portafolio**: Un portafolio es un grupo de programas o proyectos relacionados con la finalidad de entregar resultados de negocio tal como se define en la declaración de la visión del portafolio. El backlog priorizado del portafolio incorpora el backlog priorizado del producto de todos los programas en el portafolio. El backlog priorizado del producto de proyectos independientes también forma parte del portafolio.
 ## Escalamiento de Scrum en grandes Proyectos
 
 * Por lo general un proyecto grande o pequeños las consideraciones sobre el framework scrum son los mismo, salvo algunos alcances que deben detallados. por lo general un proyecto grande o pequeño se distinguen en cuanto a si necesita de multiples PO's y SM's. 
