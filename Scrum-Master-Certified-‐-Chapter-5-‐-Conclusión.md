@@ -23,10 +23,11 @@
     6. la planificación del lanzamiento y los poryectos pueden estar guiados por las funcionalidad, donde es la entrega de una serie predeterminada de funcionalidad en fase, asi como el final dep proyecto.
     7. Issues: puede exquistir desacuerdo enntre los plazos y acuerdos en cuanto a tareas asumidas por los desarrolladores, por lo que el Scrum team core debe estar de acuerdo con lo sgtes:
 
-        *  Velocidad ideal que el Scrum team puede 
-        *  Velocidad ideal que el Scrum team puede 
+        *  Velocidad ideal que el Scrum team puede alcanzar
+        *  El Scrum team prepara las estimaciones y el PO 
+        *  La responsabilidad de las desciiones clave recae en el PO 
 
-    7. 
+* **Sprint PLanning Meeting**: El equipo utiliza la lista priorizada de pendeintes del producto para planificar el sgte sprint, crear lista de pendientes del sgte sprint (**Burndown chart**).
 
 
 
