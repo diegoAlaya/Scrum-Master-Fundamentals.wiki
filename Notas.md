@@ -14,3 +14,24 @@ La reunión de planificación del sprint se divide en dos partes:
 
 2. Identificación y estimación de tareas: El Equipo Scrum decide “cómo” completar los elementos seleccionados en el backlog priorizado del producto seleccionados para cumplir con la meta del sprint. Las historias de usuario comprometidas y la tareas con esfuerzo estimado (si las hay)  se incluyen en el backlog del sprint para darles seguimiento.
 
+## ¿Cuál de las siguientes opciones es parte del Scrum de Scrums?
+De preferencia son reuniones breves donde se reúne un representante de cada Equipo Scrum (por ejemplo, el Scrum Master y otros) para compartir el estatus del trabajo en sus respectivos equipos, algo similar al Daily Standup. Generalmente no hay un límite de tiempo, lo cual permite que todos los representantes intercambien su información, incluso en proyectos muy grandes. La reunión de Scrum de Scrums se lleva a cabo en intervalos predeterminados o cuando lo requieran los equipos Scrum para facilitar el intercambio de información entre los distintos equipos. Se pueden monitorear de cerca los problemas, las dependencias y los riesgos que afectan a los múltiples equipos Scrum, lo cual ayuda a integrar y coordinar mejor el trabajo de los varios equipos que trabajan en un proyecto grande. Es responsabilidad del Chief Scrum Master (u otro Scrum Master que facilite las reuniones de Scrum de Scrums) asegurarse de que todos los representantes cuenten con un ambiente adecuado para el intercambio abierto y honesto de información, que incluya la retroalimentación de los representantes de otros equipos. Para los grandes proyectos que involucran a una cantidad considerable de equipos, se pueden convocar a múltiples niveles de dichas reuniones para compartir el estatus de cada equipo. 
+
+## ESVP 
+El ESVP es un ejercicio que se puede llevar a cabo al inicio de la reunión de retrospectiva del sprint para entender la mentalidad de los participantes y establecer el tono de la reunión. Se les pide a los asistentes que indiquen de forma anónima lo que mejor representa su punto de vista en la reunión. 
+
+• Explorador (Explorer): Quiere participar y aprender todo lo que se discutió en la retrospectiva 
+
+• Comprador (Shopper): Quiere escuchar todo y elegir lo que entiende de la retrospectiva 
+
+• Vacacionista (Vacationer): Quiere relajarse y ser turista en la retrospectiva 
+
+• Prisionero (Prisoner): Quiere estar en otro lugar y asiste a la retrospectiva por ser obligatorio 
+
+El Scrum Master recoge las respuestas; prepara y comparte la información con el grupo.
+
+## La lancha rápida (speed boat)
+La lancha rápida (speed boat) es una técnica que se puede utilizar para llevar a cabo la reunión de retrospectiva del sprint. Los miembros juegan el rol de la tripulación en una lancha. La lancha debe llegar a una isla: simbólicamente la visión del proyecto. Los asistentes utilizan notas adhesivas para llevar un registro de motores y anclas. Los “motores” ayudan a llegar a la isla, mientras que las “anclas” son cosas que están obstaculizando la llegada. Este ejercicio tiene un límite de unos cuantos minutos. Una vez que se documentan todos los elementos, se reúne la información, se discute y se prioriza por medio de un proceso de votación. Se reconocen los motores y se planifican las acciones de mitigación para las anclas dependiendo de la prioridad.
+
+## Reunión de retrospectiva
+La reunión de retrospectiva de la liberación ayuda a definir la forma en la que pueden mejorar a futuro la colaboración y la eficiencia del equipo. También se analizan las oportunidades positivas, negativas y potenciales para mejorar. Esta reunión no tiene un time-box asignado y se puede llevar a cabo en forma presencial o en formato virtual. Entre los asistentes se encuentran: el equipo del proyecto, el Chief Scrum Master, el Chief Product Owner y los interesados del negocio. Durante la reunión, se documentan las lecciones aprendidas y los participantes buscan oportunidades para mejorar los procesos y atender las ineficiencias. Si el equipo principal de Scrum o el Scrum Guidance Body no tienen autoridad para aprobar las sugerencias de mejoramiento, estas sugerencias deben de presentarse ante los ejecutivos de la organización u a otras personas ajenas al proyecto.
