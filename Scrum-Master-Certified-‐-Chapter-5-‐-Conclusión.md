@@ -34,5 +34,21 @@
         * Objetivo - Division: El PO explica las historias de usuario de mayor prioridad o reuqerimientos en la lista priorizada de pendeintes, el equipo en colaboracion con el PO defines las _metas del sprint_
         * Estimación de tareas: El equipo decido como completar los elementos selectos de la lista priorizada de pendeintes del producto para cumplir la meta
 
+* **Daily standup meeting**: 
+    1. Qué termine ayer?
+    2. Qué terminare hoy?
+    3. Hay algún impedimento?
+
+* **Sprint Review Meeting**:
+    1. 4 Hrs por n sprint de un mes
+    2. El equipo scrum presenta los entregables del actual sprint al PO
+    3. El PO revisa el producto o lo incrementos y los compara con los criterios de aceptación acordados (Acepta o rechaza las historias de usuarios completadas)
+
+* **Retrospect Sprint**: 
+    1. 4 Hrs por n sprint de un mes
+    2. Reflexiones de los procesos, opotunidades de mejora, mejores practicas.
+
+
+
 
 
