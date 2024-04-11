@@ -1,4 +1,4 @@
-* Proyecto: **Canal de ventas Online de la Empresa XXX"
+* Proyecto:  **Canal de ventas Online de la Empresa XXX**
 
 * **Project Vision Meeting**: Involucra a los socios claves en el proyecto, explicar la necesidad empresarial que el proyecto busca cumplir y como se hara para lograrla.
     1. Contexto del negocio
@@ -27,7 +27,12 @@
         *  El Scrum team prepara las estimaciones y el PO 
         *  La responsabilidad de las desciiones clave recae en el PO 
 
-* **Sprint PLanning Meeting**: El equipo utiliza la lista priorizada de pendeintes del producto para planificar el sgte sprint, crear lista de pendientes del sgte sprint (**Burndown chart**).
+* **Sprint PLanning Meeting**: El equipo utiliza la lista priorizada de pendeintes del producto para: 
+    1. planificar el sgte sprint
+    2. crear lista de pendientes del sgte sprint (**Burndown chart**).
+    3. 8 Hrs x 1 Mes Sprint, dividido en dos partes
+        * Objetivo - Division: El PO explica las historias de usuario de mayor prioridad o reuqerimientos en la lista priorizada de pendeintes, el equipo en colaboracion con el PO defines las _metas del sprint_
+        * Estimación de tareas: El equipo decido como completar los elementos selectos de la lista priorizada de pendeintes del producto para cumplir la meta
 
 
 
